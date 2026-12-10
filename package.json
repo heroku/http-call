@@ -18,7 +18,7 @@
     "@types/node": "22.16.5",
     "@types/sinon": "^22.0.0",
     "@vitest/coverage-v8": "^4.1.11",
-    "eslint": "^7.32.0",
+    "eslint": "^10.16.0",
     "eslint-config-oclif": "^4.0.0",
     "eslint-config-oclif-typescript": "^1.0.2",
     "nock": "^13.5.6",
