@@ -1,5 +1,14 @@
 # Changelog
 
+## [5.6.4](https://github.com/heroku/http-call/compare/http-call-v5.6.3...http-call-v5.6.4) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#148](https://github.com/heroku/http-call/issues/148)) ([1d57dee](https://github.com/heroku/http-call/commit/1d57deeaf665be2349c6bb688ed1aece28cec86e))
+* bump glob from 14.0.3 to 14.0.7 ([#145](https://github.com/heroku/http-call/issues/145)) ([f5436c1](https://github.com/heroku/http-call/commit/f5436c1aa8d0e30ce44c146ca974181ef2ec0a85))
+* bump minimatch from 11.0.4 to 11.0.10 ([#146](https://github.com/heroku/http-call/issues/146)) ([2c04b8f](https://github.com/heroku/http-call/commit/2c04b8f02b77abb375c936852365247185e41c35))
+
 ## [5.6.3](https://github.com/heroku/http-call/compare/http-call-v5.6.2...http-call-v5.6.3) (2026-10-29)
 
 
